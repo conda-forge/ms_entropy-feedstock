@@ -1,5 +1,5 @@
 {% set name = "ms_entropy" %}
-{% set version = "1.5.3" %}
+{% set version = "1.6.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ms_entropy-{{ version }}.tar.gz
-  sha256: 0a859e28bf68596666478c2794d425ca022138f6242f11c85b74690e685674af
+  sha256: fbec979f8311d42ea1e4c8369ea032d31cf1c70ddf457acbe9f5e71f377cd6cb
   patches:
     - 0001-setup.patch
 
@@ -15,7 +15,7 @@ build:
   skip: true  # [py<37]
   skip: true  # [py<39 and osx]
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 2
+  number: 0
 
 requirements:
   build:
